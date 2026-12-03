@@ -21,13 +21,6 @@ void sum_pair() {
     (void)total;
 }
 
-void average_values() {
-    int values[3] = {12, 18, 24};
-    int total = values[0] + values[1] + values[2];
-    int average = total / 3;
-    (void)average;
-}
-
 void shift_right() {
     unsigned int n = 256u;
     unsigned int shifted = n >> 3;
@@ -41,19 +34,16 @@ void max_of_two() {
 }
 
 extern "C" int serene_orbit();
-extern "C" void clever_orbit();
-extern "C" void silver_signal();
-extern "C" void radiant_cove();
+extern "C" void cedar_ember();
+extern "C" void frost_prism();
 
 int main() {
     integer_sqrt();
     count_down();
     sum_pair();
-    average_values();
     shift_right();
     max_of_two();
-    clever_orbit();
-    silver_signal();
-    radiant_cove();
+    cedar_ember();
+    frost_prism();
     return serene_orbit();
 }
