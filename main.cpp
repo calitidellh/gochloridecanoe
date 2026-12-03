@@ -28,16 +28,32 @@ void average_values() {
     (void)average;
 }
 
+void shift_right() {
+    unsigned int n = 256u;
+    unsigned int shifted = n >> 3;
+    (void)shifted;
+}
+
+void max_of_two() {
+    int a = 33, b = 57;
+    int m = (a > b) ? a : b;
+    (void)m;
+}
+
 extern "C" int serene_orbit();
-extern "C" void frost_spruce();
-extern "C" void golden_marble();
+extern "C" void clever_orbit();
+extern "C" void silver_signal();
+extern "C" void radiant_cove();
 
 int main() {
     integer_sqrt();
     count_down();
     sum_pair();
     average_values();
-    frost_spruce();
-    golden_marble();
+    shift_right();
+    max_of_two();
+    clever_orbit();
+    silver_signal();
+    radiant_cove();
     return serene_orbit();
 }
