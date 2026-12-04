@@ -8,12 +8,6 @@ void integer_sqrt() {
     (void)root;
 }
 
-void count_down() {
-    int acc = 0;
-    for (int i = 8; i > 0; --i) acc += i;
-    (void)acc;
-}
-
 void sum_pair() {
     int left = 3;
     int right = 9;
@@ -34,16 +28,15 @@ void max_of_two() {
 }
 
 extern "C" int serene_orbit();
-extern "C" void cedar_ember();
-extern "C" void frost_prism();
+extern "C" void placid_beacon();
+extern "C" void hidden_lantern();
 
 int main() {
     integer_sqrt();
-    count_down();
     sum_pair();
     shift_right();
     max_of_two();
-    cedar_ember();
-    frost_prism();
+    placid_beacon();
+    hidden_lantern();
     return serene_orbit();
 }
